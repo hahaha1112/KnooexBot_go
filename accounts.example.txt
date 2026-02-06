@@ -1,0 +1,3 @@
+# Put ONE EVM private key per line, for example:
+# 0x0123abcd...
+

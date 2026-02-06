@@ -1,0 +1,22 @@
+# Secrets / local config
+accounts.txt
+proxy.txt
+.env
+.env.*
+
+# Go
+bin/
+*.exe
+*.out
+.gotmp/
+.gocache/
+.gomodcache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

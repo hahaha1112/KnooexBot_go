@@ -1,0 +1,7 @@
+# Optional: put ONE proxy per line, for example:
+# 127.0.0.1:7897
+# http://127.0.0.1:7897
+# https://127.0.0.1:7897
+# socks5://127.0.0.1:7897
+# http://user:pass@127.0.0.1:7897
+
